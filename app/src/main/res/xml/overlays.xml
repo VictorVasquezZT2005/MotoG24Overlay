@@ -74,4 +74,5 @@
     <item target="integer/config_nightDisplayColorTemperatureDefault" value="@integer/config_nightDisplayColorTemperatureDefault" />
     <item target="integer/config_nightDisplayColorTemperatureMax" value="@integer/config_nightDisplayColorTemperatureMax" />
     <item target="integer/config_nightDisplayColorTemperatureMin" value="@integer/config_nightDisplayColorTemperatureMin" />
+    <item target="string/config_mainBuiltInDisplayCutout" value="@string/config_mainBuiltInDisplayCutout" />
 </overlay>
